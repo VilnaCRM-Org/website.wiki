@@ -9,7 +9,7 @@ Welcome to the documentation and Architectural Decision Records (ADRs) for our s
     - [Getting Started](#getting-started)
     - [Customization](#customization)
 3. [Architectural Decision Records](#architectural-decision-records)
-    - [ADR-001: Class or functional components](docs/ADR-001-class-or-functional-components.md)
+    - [ADR-001: Class or functional components](docs/ADR‐001-class-or-functional-components)
 4. [Contributing](#contributing)
 
 ## Introduction
@@ -30,7 +30,7 @@ This wiki serves as a central hub for all documentation related to our static we
 
 ADR documents capture important architectural decisions made during the development of the static website. Each ADR is linked below:
 
-- [ADR-001: Class or functional components](docs/ADR-001-class-or-functional-components.md)
+- [ADR-001: Class or functional components](docs/ADR‐001-class-or-functional-components)
 
 ## Contributing
 
