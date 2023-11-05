@@ -28,6 +28,8 @@ This wiki serves as a central hub for all documentation related to our static we
 
 ## Architectural Decision Records
 
+[ADR Template](https://github.com/VilnaCRM-Org/website/wiki/ADR-Template)
+
 ADR documents capture important architectural decisions made during the development of the static website. Each ADR is linked below:
 
 - [ADR-001: Class or functional components](ADR‐001-class-or-functional-components)
