@@ -1,8 +1,8 @@
 # ADR for Selecting SSR Framework: Next.js vs. Astro
 
 * **Status**: Proposed
-* **Deciders**: [Project Team Members]
-* **Date**: [YYYY-MM-DD]
+* **Deciders**: [@kravalg](https://github.com/kravalg), [@TuranC](https://github.com/TuranC)
+* **Date**: [2024-01-05]
 
 **Technical Story**: [This decision is relevant to the selection of an appropriate Server-Side Rendering (SSR) framework for our web application.]
 
