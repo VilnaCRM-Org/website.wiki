@@ -2,7 +2,7 @@
 
 * **Status**: Proposed
 * **Deciders**: [@kravalg](https://github.com/kravalg), [@TuranC](https://github.com/TuranC)
-* **Date**: [2024-01-05]
+* **Date**: 2024-01-05
 
 **Technical Story**: [This decision is relevant to the selection of an appropriate Server-Side Rendering (SSR) framework for our web application.]
 
