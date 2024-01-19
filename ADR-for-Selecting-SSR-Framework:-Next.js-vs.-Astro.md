@@ -25,7 +25,7 @@ We need to choose a Server-Side Rendering (SSR) framework for our web applicatio
 
 ## Decision Outcome
 
-Chosen option: "TBD", because [justification will be based on the analysis of the pros and cons of each option, in relation to the decision drivers].
+Chosen option: "Astro", because Astro is faster, and it focuses on performance and modern web standards
 
 ### Positive Consequences
 
