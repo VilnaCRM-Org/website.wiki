@@ -1,6 +1,6 @@
 # ADR for Selecting SSR Framework: Next.js vs. Astro
 
-* **Status**: Proposed
+* **Status**: Approved
 * **Deciders**: [@kravalg](https://github.com/kravalg), [@TuranC](https://github.com/TuranC), [@vlas-pravsha](https://github.com/Vlas-Pravsha)
 * **Date**: 2024-01-05
 
