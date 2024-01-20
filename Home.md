@@ -33,6 +33,8 @@ This wiki serves as a central hub for all documentation related to our static we
 ADR documents capture important architectural decisions made during the development of the static website. Each ADR is linked below:
 
 - [ADR-001: Class or functional components](ADR‐001-class-or-functional-components)
+- [ADR-002: for Selecting SSR Framework: Next.js vs. Astro](ADR‐002-for-Selecting-SSR-Framework:-Next.js-vs.-Astro)
+ 
 
 ## Contributing
 
