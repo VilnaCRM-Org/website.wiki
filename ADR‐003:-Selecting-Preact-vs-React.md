@@ -55,7 +55,7 @@ Chosen option: "Preact," because it offers a more lightweight library with a foc
 
 ## Links
 
-* **Peact**: https://preactjs.com/
+* **Preact**: https://preactjs.com/
 * **React**: https://react.dev/
 * **Benchmark**: https://krausest.github.io/js-framework-benchmark/2023/table_chrome_120.0.6099.62.html
 * **Wiki page**: https://github.com/VilnaCRM-Org/website/wiki
