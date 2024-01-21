@@ -45,6 +45,7 @@ Chosen option: "Preact," because it offers a more lightweight library with a foc
 * **Good**, because it is advantageous as it accelerates the initial display on mobile devices by 1.5 times.
 * **Good**, because it provides a similar API to React, making it easier for React developers to transition.
 * **Bad**, because it has a smaller community and ecosystem compared to React.
+* **Bad**, because there are potential compatibility issues with certain libraries or third-party components, requiring additional development efforts.
 
 ### React
 
