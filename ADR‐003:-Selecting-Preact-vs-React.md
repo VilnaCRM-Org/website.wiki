@@ -1,4 +1,4 @@
-# ADR-003: Selecting Preact vs React
+# ADR: Selecting Preact vs React
 
 * **Status**: Proposed
 * **Deciders**: [@kravalg](https://github.com/kravalg), [@TuranC](https://github.com/TuranC), [@vlas-pravsha](https://github.com/Vlas-Pravsha)
