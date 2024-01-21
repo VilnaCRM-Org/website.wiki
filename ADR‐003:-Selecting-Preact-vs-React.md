@@ -27,6 +27,7 @@ The project requires choosing between Preact and React for building the frontend
 ### Preact
 
 * **Good**, because it has a smaller bundle size, suitable for performance-critical applications.
+* **Good**, because is advantageous as it accelerates the initial display on mobile devices by 1.5 times.
 * **Good**, because it provides a similar API to React, making it easier for React developers to transition.
 * **Bad**, because it has a smaller community and ecosystem compared to React.
 
