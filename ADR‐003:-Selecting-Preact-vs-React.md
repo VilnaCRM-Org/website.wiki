@@ -34,7 +34,6 @@ Chosen option: "Preact," because it offers a more lightweight library with a foc
 
 ### Negative Consequences
 
-* Learning Curve: If the development team is unfamiliar with Preact, there might be a learning curve, which could temporarily slow down the development process.
 * Limited Ecosystem: Preact might have a smaller ecosystem compared to more established frameworks like React. This could mean fewer readily available plugins or community support.
 * Compatibility Issues: As Preact is not as widely adopted as some other frameworks, there could be compatibility issues with certain libraries or third-party components. This may require additional development efforts to address.
 
