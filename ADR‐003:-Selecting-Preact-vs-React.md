@@ -21,7 +21,8 @@ When embarking on the development of our static website with React, a pivotal de
 * Preact
 * React
 
-** Decision Outcome
+## Decision Outcome
+
 Chosen option: "Preact," because it offers a more lightweight library with a focus on speed and efficiency, making it well-suited for our goal of optimizing website performance.
 
 
