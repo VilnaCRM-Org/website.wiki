@@ -13,7 +13,8 @@ The project requires choosing between Preact and React for building the frontend
 ## Decision Drivers
 
 * **Performance** The library should enable fast page loads and efficient data handling.
-* **Ecosystem** support and third-party libraries
+* **Developer** Experience: Ease of use, community support, and learning curve.
+* **Ecosystem** support and third-party libraries.
 * **Developer** Experience: Ease of use, community support, and learning curve.
 
 ## Considered Options
