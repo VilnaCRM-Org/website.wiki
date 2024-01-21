@@ -1,72 +1,41 @@
-# [short title of solved problem and solution]
+# ADR-003: Selecting Preact vs React
 
-* Status: [proposed | rejected | accepted | deprecated | … | superseded by [ADR-0005](0005-example.md)] <!-- optional -->
-* Deciders: [list everyone involved in the decision] <!-- optional -->
-* Date: [YYYY-MM-DD when the decision was last updated] <!-- optional -->
+* **Status**: Proposed
+* **Deciders**: [@kravalg](https://github.com/kravalg), [@TuranC](https://github.com/TuranC), [@vlas-pravsha](https://github.com/Vlas-Pravsha)
+* **Date**: 2024-01-19
 
-Technical Story: [description | ticket/issue URL] <!-- optional -->
+**Technical Story**: This decision is driven by the critical need to enhance the speed and overall performance of our website.
 
 ## Context and Problem Statement
 
-[Describe the context and problem statement, e.g., in free form using two to three sentences. You may want to articulate the problem in form of a question.]
+The project requires choosing between Preact and React for building the frontend. Both frameworks are popular choices for building user interfaces, and the team needs to decide which one to use based on the project's requirements and constraints.
 
-## Decision Drivers <!-- optional -->
+## Decision Drivers
 
-* [driver 1, e.g., a force, facing concern, …]
-* [driver 2, e.g., a force, facing concern, …]
-* … <!-- numbers of drivers can vary -->
+* **Performance** The library should enable fast page loads and efficient data handling.
+* **Ecosystem** support and third-party libraries
+* **Developer** Experience: Ease of use, community support, and learning curve.
 
 ## Considered Options
 
-* [option 1]
-* [option 2]
-* [option 3]
-* … <!-- numbers of options can vary -->
-
-## Decision Outcome
-
-Chosen option: "[option 1]", because [justification. e.g., only option, which meets k.o. criterion decision driver | which resolves force force | … | comes out best (see below)].
-
-### Positive Consequences <!-- optional -->
-
-* [e.g., improvement of quality attribute satisfaction, follow-up decisions required, …]
-* …
-
-### Negative Consequences <!-- optional -->
-
-* [e.g., compromising quality attribute, follow-up decisions required, …]
-* …
+* Preact
+* React
 
 ## Pros and Cons of the Options <!-- optional -->
 
-### [option 1]
+### Preact
 
-[example | description | pointer to more information | …] <!-- optional -->
+* **Good**, because it has a smaller bundle size, suitable for performance-critical applications.
+* **Good**, because it provides a similar API to React, making it easier for React developers to transition.
+* **Bad**, because it has a smaller community and ecosystem compared to React.
 
-* Good, because [argument a]
-* Good, because [argument b]
-* Bad, because [argument c]
-* … <!-- numbers of pros and cons can vary -->
+### React
 
-### [option 2]
+* **Good**, because of a large and active community, providing better support and resources.
+* **Good**, because of extensive third-party library support.
+* **Bad**, because of a potentially steeper learning curve for developers new to React.
 
-[example | description | pointer to more information | …] <!-- optional -->
+## Links
 
-* Good, because [argument a]
-* Good, because [argument b]
-* Bad, because [argument c]
-* … <!-- numbers of pros and cons can vary -->
-
-### [option 3]
-
-[example | description | pointer to more information | …] <!-- optional -->
-
-* Good, because [argument a]
-* Good, because [argument b]
-* Bad, because [argument c]
-* … <!-- numbers of pros and cons can vary -->
-
-## Links <!-- optional -->
-
-* [Link type] [Link to ADR] <!-- example: Refined by [ADR-0005](0005-example.md) -->
-* … <!-- numbers of links can vary -->
+* https://preactjs.com/
+* https://react.dev/
