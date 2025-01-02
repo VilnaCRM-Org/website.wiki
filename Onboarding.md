@@ -210,4 +210,3 @@ If you need help, reach out:
 Congratulations on taking the first step in your VilnaCRM journey! We appreciate your time and effort to learn our processes, and we are here to support you. Start exploring the repositories, experiment with small fixes or features, and don’t hesitate to ask questions in Slack.
 
 **Thank you for joining the VilnaCRM team, and we look forward to building great software together!**
-```
