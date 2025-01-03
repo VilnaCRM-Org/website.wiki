@@ -120,7 +120,7 @@ export const Button: React.FC<ButtonProps> = ({ onClick, label }) => {
 
 ### Testing Tools
 - **Jest** for unit tests.
-- **Playwright** or **Cypress** for end-to-end (E2E) tests.
+- **Playwright** for end-to-end (E2E) tests and [visual tests](https://www.chromatic.com/blog/how-to-visual-test-ui-using-playwright/).
 - **React Testing Library** for component testing (where applicable).
 
 ### Best Practices for Writing Tests
@@ -186,7 +186,7 @@ Additionally, we use:
 
 ### Recommended Online Courses & Tutorials
 - **React Official Documentation**: [react.dev](https://react.dev/)
-- **Webpack Official Documentation**: [webpack.js.org](https://webpack.js.org/)
+- **MUI Official Documentation**: [mui.com](https://mui.com/material-ui/getting-started/)
 - **Next.js Official Documentation**: [nextjs.org/docs](https://nextjs.org/docs)
 
 ### Coding Challenge Platforms
@@ -207,6 +207,8 @@ If you need help, reach out:
 
 ## Next Steps
 
-Congratulations on taking the first step in your VilnaCRM journey! We appreciate your time and effort to learn our processes, and we are here to support you. Start exploring the repositories, experiment with small fixes or features, and don’t hesitate to ask questions in Slack.
+Congratulations on taking the first step in your VilnaCRM journey
+We appreciate your time and effort to learn our processes, and we are here to support you.
+Start exploring the repositories, experiment with small fixes or features, and don’t hesitate to ask questions in Slack.
 
 **Thank you for joining the VilnaCRM team, and we look forward to building great software together!**
