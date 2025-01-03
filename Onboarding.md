@@ -1,5 +1,3 @@
-# Frontend Onboarding
-
 Welcome to **VilnaCRM**!
 
 We’re excited to have you join us as a new front-end contributor. This document will help you set up your development environment, understand our project architecture and tech stack, and familiarize yourself with our coding standards and processes.
