@@ -50,7 +50,7 @@ This onboarding document aims to help new interns, trainees, and contributors qu
 ## Project Architecture & Tech Stack
 
 ### Frameworks & Libraries
-- We mainly use **React** with **Next.js** for server-side rendering.
+- We mainly use **React** with **Next.js** for [server-side generation](https://strapi.io/blog/ssr-vs-ssg-in-nextjs-differences-advantages-and-use-cases).
 
 ### Folder Structure & Key Components
 Our frontend code is loosely based on the principles outlined in [bulletproof-react](https://github.com/alan2207/bulletproof-react/tree/master).
