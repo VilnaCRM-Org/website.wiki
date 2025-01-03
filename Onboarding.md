@@ -43,7 +43,7 @@ This onboarding document aims to help new interns, trainees, and contributors qu
 - Please adhere to our **commit message conventions** specified [in our CONTRIBUTING.md file](https://github.com/VilnaCRM-Org/website/blob/main/CONTRIBUTING.md).
 
 ### Build & Bundling Tool
-- **Webpack** is our primary bundler. Familiarity with basic Webpack configuration is helpful.
+- [**Next.js compiler**](https://nextjs.org/docs/pages/building-your-application/deploying) is our primary bundler. Familiarity with basic configuration is helpful.
 
 ---
 
