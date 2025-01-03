@@ -74,13 +74,12 @@ We have a shared UI toolkit and other internal libraries. See:
 ## Coding Standards & Best Practices
 
 ### Style Guidelines
-- We use **ESLint**, **Prettier**, and other linters. Always check CI rules and run:
+- We use **Next lint**, **Prettier**, **Typescript linter** and other linters. Always check CI rules and run:
   ```bash
-  pnpm help
-  ```
-  or
-  ```bash
-  make help
+    pnpm format
+    pnpm lint:next
+    pnpm lint:tsc
+    pnpm lint:md
   ```
   for instructions on how to fix code style automatically.
 
