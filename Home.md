@@ -9,7 +9,6 @@ Welcome to the documentation and Architectural Decision Records (ADRs) for our s
     - [Getting Started](#getting-started)
     - [Customization](#customization)
 3. [Architectural Decision Records](#architectural-decision-records)
-    - [ADR-001: Class or functional components](ADR‐001-class-or-functional-components)
 4. [Contributing](#contributing)
 
 ## Introduction
@@ -20,22 +19,18 @@ This wiki serves as a central hub for all documentation related to our static we
 
 ### Getting Started
 
-- [Installation](https://github.com/VilnaCRM-Org/website/README.md)
+- [Installation](https://github.com/VilnaCRM-Org/website/blob/main/README.md#minimal-installation)
 
 ### Customization
 
-- [Themes](docs/customization/themes.md)
+- [Themes](https://mui.com/material-ui/customization/theming/)
 
 ## Architectural Decision Records
 
 [ADR Template](https://github.com/VilnaCRM-Org/website/wiki/ADR-Template)
 
-ADR documents capture important architectural decisions made during the development of the static website. Each ADR is linked below:
-
-- [ADR-001: Class or functional components](ADR‐001-class-or-functional-components)
-- [ADR-002: for Selecting SSR Framework: Next.js vs. Astro](ADR‐002-for-Selecting-SSR-Framework:-Next.js-vs.-Astro)
- 
+ADR documents capture important architectural decisions made during the development of the static website. Each ADR is linked below in **Pages** section.
 
 ## Contributing
 
-We welcome contributions from the community. If you'd like to contribute to the project or report issues, please refer to our [Contribution Guidelines](https://github.com/VilnaCRM-Org/website/CONTRIBUTING.md).
+We welcome contributions from the community. If you'd like to contribute to the project or report issues, please refer to our [Contribution Guidelines](https://github.com/VilnaCRM-Org/website/blob/main/CONTRIBUTING.md).
