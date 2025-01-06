@@ -178,6 +178,7 @@ Additionally, we use:
 - **Frontend SPA Template**: [GitHub - frontend-spa-template](https://github.com/VilnaCRM-Org/frontend-spa-template)
 - **Figma** (UI/UX designs): [VilnaCRM Figma Project](https://www.figma.com/design/cbyqPMtiPNJGIIQH9eKZ9Y/VilnaCRM?node-id=19-965&t=WaLtNPlYvfpvAIJz-1)
 - **Architecture & Best Practices**: [bulletproof-react](https://github.com/alan2207/bulletproof-react/tree/master)
+- **C4 diagram**: [miro board](https://miro.com/app/board/uXjVMG64hTs=/?share_link_id=30362886260)
 - **Website**: [GitHub - website](https://github.com/VilnaCRM-Org/website) and its [Wiki](https://github.com/VilnaCRM-Org/website/wiki)
 - **CRM**: [GitHub - crm](https://github.com/VilnaCRM-Org/crm)
 - **UI Kit**: [GitHub - ui-toolkit](https://github.com/VilnaCRM-Org/ui-toolkit)
