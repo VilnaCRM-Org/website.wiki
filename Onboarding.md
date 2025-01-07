@@ -24,8 +24,9 @@ This onboarding document aims to help new interns, trainees, and contributors qu
 ## Development Environment & Setup
 
 ### Operating System Requirements
-- **Ubuntu** or **macOS** are recommended for compatibility.
-- **Node.js 20** is required.
+- **Ubuntu** or **macOS** (Unix-based, CI-tested)
+- **Node.js 20** required
+- **No Windows/WSL** or proprietary tools (not supported)
 
 ### IDE Recommendations
 - We recommend using **WebStorm**. If you are a student, you can obtain a student license for free.
