@@ -184,6 +184,7 @@ Additionally, we use:
 - **CRM**: [GitHub - crm](https://github.com/VilnaCRM-Org/crm)
 - **UI Kit**: [GitHub - ui-toolkit](https://github.com/VilnaCRM-Org/ui-toolkit)
 - **BFF Template**: [GitHub - ts-bff-template](https://github.com/VilnaCRM-Org/ts-bff-template)
+- **Pull Requests**: [How to work with Pull Requests](https://github.com/VilnaCRM-Org/docs/wiki/Pull-Requests,-CI-Pipelines,-and-Review-Process)
 
 ### Recommended Online Courses & Tutorials
 - **React Official Documentation**: [react.dev](https://react.dev/)
