@@ -29,7 +29,8 @@ This onboarding document aims to help new interns, trainees, and contributors qu
 - **No Windows/WSL** or proprietary tools (not supported)
 
 ### IDE Recommendations
-- We recommend using **WebStorm**. If you are a student, you can obtain a student license for free.
+- We recommend using **WebStorm** with AI Assistant or **Cursor AI**. If you are a student, you can obtain a student license for free.
+- 
 
 ### Cloning Repositories & Installing Dependencies
 1. Navigate to the [VilnaCRM Website repository](https://github.com/VilnaCRM-Org/website?tab=readme-ov-file#minimal-installation).
