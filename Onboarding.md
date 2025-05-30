@@ -210,6 +210,8 @@ If you need help, reach out:
 
 ## Next Steps
 
+[Day to day workflow](https://github.com/VilnaCRM-Org/docs/wiki/Daily-Work-Guide)
+
 Congratulations on taking the first step in your VilnaCRM journey
 
 We appreciate your time and effort to learn our processes, and we are here to support you.
