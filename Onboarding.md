@@ -39,7 +39,7 @@ Also, please install the [Coderabbit AI Plugin](https://www.coderabbit.ai/blog/w
 2. Follow the “Minimal Installation” instructions in the repository’s README.
 3. Once the repository is cloned locally, install dependencies:
    ```bash
-   pnpm install
+   make install
    ```
 
 ### Version Control Configuration
@@ -80,10 +80,10 @@ We have a shared UI toolkit and other internal libraries. See:
 ### Style Guidelines
 - We use **Next lint**, **Prettier**, **Typescript linter** and other linters. Always check CI rules and run:
   ```bash
-    pnpm format
-    pnpm lint:next
-    pnpm lint:tsc
-    pnpm lint:md
+    make format
+    make lint-eslint
+    make lint-tsc
+    make lint-md
   ```
   for instructions on how to fix code style automatically.
 
@@ -134,10 +134,10 @@ export const Button: React.FC<ButtonProps> = ({ onClick, label }) => {
 ### Running & Interpreting Tests
 - Run your tests locally before pushing any changes:
   ```bash
-  pnpm test:e2e
-  pnpm test:mutation
-  pnpm test:visual
-  pnpm test:unit
+  make test-e2e
+  make test-mutation
+  make test-visual
+  make test-unit-all
   ```
 - Check the terminal output or CI logs for errors or coverage summaries.
 
